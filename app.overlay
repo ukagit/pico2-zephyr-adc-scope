@@ -1,0 +1,9 @@
+&dma {
+	status = "okay";
+};
+
+&zephyr_udc0 {
+	cdc_acm_uart0 {
+		hw-flow-control;
+	};
+};

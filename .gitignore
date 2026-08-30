@@ -1,0 +1,28 @@
+# Zephyr build products
+build/
+zephyr/
+CMakeCache.txt
+compile_commands.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Messdaten und erzeugte Grafiken
+*.raw
+*.bin
+*.csv
+scope_*.png
+capture_*.png
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
